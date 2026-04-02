@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: s3-oidc-demo-sa
+  namespace: s3-oidc-demo
+  labels:
+    app: s3-oidc-demo
+    env: prod
+  # annotations:
+  #   eks.amazonaws.com/role-arn: arn:aws:iam::183295435445:role/s3-oidc-demo-role
